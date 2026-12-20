@@ -1,0 +1,14 @@
+# Runtime state, secrets & generated caches (never commit or ship in zip!)
+governance_state/
+__pycache__/
+*.pyc
+*.pyo
+*.key
+*.token
+*.db-wal
+*.db-shm
+*.tmp
+.gov_tmp_*
+.snap_tmp_*
+seed_app/logs/access_simulated.log
+ConsentLedger_CyberNex_CB26-071.zip
